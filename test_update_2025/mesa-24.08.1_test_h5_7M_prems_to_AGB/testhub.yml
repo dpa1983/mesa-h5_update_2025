@@ -1,0 +1,88 @@
+    - inlist: inlist_start_header
+      runtime_minutes:   0.10
+      model_number:           51
+      star_age:     5.0000000000000000E-01
+      num_retries:            0
+      log_rel_run_E_err:       -10.7033413185073805
+      steps:          391
+      retries:            0
+      redos:            0
+      solver_calls_made:          391
+      solver_calls_failed:            0
+      solver_iterations:         1125
+    - inlist: inlist_7M_prems_to_AGB_header
+    - inlist: inlist_start_header
+      runtime_minutes:   0.10
+      model_number:           51
+      star_age:     5.0000000000000000E-01
+      num_retries:            0
+      log_rel_run_E_err:       -10.7033413185073805
+      steps:          391
+      retries:            0
+      redos:            0
+      solver_calls_made:          391
+      solver_calls_failed:            0
+      solver_iterations:         1125
+    - inlist: inlist_7M_prems_to_AGB_header
+    - inlist: inlist_start_header
+      runtime_minutes:   0.10
+      model_number:           51
+      star_age:     5.0000000000000000E-01
+      num_retries:            0
+      log_rel_run_E_err:       -10.7033413185073805
+      steps:          391
+      retries:            0
+      redos:            0
+      solver_calls_made:          391
+      solver_calls_failed:            0
+      solver_iterations:         1125
+    - inlist: inlist_7M_prems_to_AGB_header
+      runtime_minutes:   3.23
+      model_number:          500
+      star_age:     4.5023796919820711E+07
+      num_retries:            4
+      log_rel_run_E_err:        -8.5670302990918525
+      steps:          449
+      retries:            4
+      redos:            0
+      solver_calls_made:          453
+      solver_calls_failed:            4
+      solver_iterations:         2614
+    - inlist: inlist_start_header
+      runtime_minutes:   0.10
+      model_number:           51
+      star_age:     5.0000000000000000E-01
+      num_retries:            0
+      log_rel_run_E_err:       -10.7033413185073805
+      steps:          391
+      retries:            0
+      redos:            0
+      solver_calls_made:          391
+      solver_calls_failed:            0
+      solver_iterations:         1125
+    - inlist: inlist_start_header
+      runtime_minutes:   0.10
+      model_number:           51
+      star_age:     5.0000000000000000E-01
+      num_retries:            0
+      log_rel_run_E_err:       -10.7033413185073805
+      steps:          391
+      retries:            0
+      redos:            0
+      solver_calls_made:          391
+      solver_calls_failed:            0
+      solver_iterations:         1125
+    - inlist: inlist_7M_prems_to_AGB_header
+      runtime_minutes:   3.23
+      model_number:          500
+      star_age:     4.5023796919820711E+07
+      num_retries:            4
+      log_rel_run_E_err:        -8.5670302990918525
+      steps:          449
+      retries:            4
+      redos:            0
+      solver_calls_made:          453
+      solver_calls_failed:            4
+      solver_iterations:         2614
+    - inlist: inlist_start_header
+    - inlist: inlist_7M_prems_to_AGB_header
